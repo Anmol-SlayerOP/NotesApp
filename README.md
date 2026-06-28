@@ -7,7 +7,7 @@ A robust multi-user notes service backend built with Node.js, TypeScript, Postgr
 
 ---
 
-## Tech Stack 
+## Tech Stack  
 
 | Layer | Technology |
 |---|---|
